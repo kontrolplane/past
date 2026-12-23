@@ -1,6 +1,6 @@
 module github.com/kontrolplane/past
 
-go 1.26.2
+go 1.26.12
 
 require (
 	charm.land/bubbles/v2 v2.2.2
