@@ -1,7 +1,7 @@
 # Records the README demo entirely inside a container, so generating it never
 # puts a gpg key, password store, agent, or toolchain on the host. Build context
 # is the repo root: `docker build -f vhs/Dockerfile .` (wired up in `make vhs`).
-FROM golang:1.26-bookworm AS build
+FROM golang:1.27-bookworm AS build
 
 WORKDIR /src
 
